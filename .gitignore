@@ -1,0 +1,7 @@
+AGENTS.md
+data/
+var/
+
+composer.lock
+vendor/
+tests/
